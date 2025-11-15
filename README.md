@@ -1,5 +1,13 @@
 # periodic-lookup
 
+This little hobby project will just be me building out an interactive periodic table.
+
+Because why not.
+
+If you've read this far, feel free to say hi to me [on Github](https://github.com/tkdguy85) or on [LinkedIn](https://www.linkedin.com/in/tkdguy85/)
+
+## Boiler read me stuff
+
 This template should help get you started developing with Vue 3 in Vite.
 
 ## Recommended IDE Setup
