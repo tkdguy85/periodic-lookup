@@ -1,9 +1,9 @@
 <script setup>
-import TheWelcome from '../components/TheWelcome.vue'
+import PeriodicTable from '../components/PeriodicTable.vue'
 </script>
 
 <template>
   <main>
-    <TheWelcome />
+    <PeriodicTable />
   </main>
 </template>
