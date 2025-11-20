@@ -2,6 +2,8 @@
 
 This little hobby project will just be me building out an interactive periodic table.
 
+Potentially adding a simple matching flash card game to help with memorizing the element symbols.
+
 Because why not.
 
 If you've read this far, feel free to say hi to me [on Github](https://github.com/tkdguy85) or on [LinkedIn](https://www.linkedin.com/in/tkdguy85/)

@@ -5,14 +5,15 @@ import { RouterLink, RouterView } from 'vue-router'
 
 <template>
   <header>
-
+    <div>This is going to be the main page</div>
   </header>
 
-  <RouterView />
+  <!-- <RouterView /> -->
 </template>
 
 <style scoped>
-header {
+/* Potentially gutting this  */
+/* header {
   line-height: 1.5;
   max-height: 100vh;
 }
@@ -48,7 +49,7 @@ nav a:first-of-type {
 }
 
 @media (min-width: 1024px) {
-  /* header {
+  header {
     display: flex;
     place-items: center;
     padding-right: calc(var(--section-gap) / 2);
@@ -62,7 +63,7 @@ nav a:first-of-type {
     display: flex;
     place-items: flex-start;
     flex-wrap: wrap;
-  } */
+  } 
 
   nav {
     text-align: left;
@@ -72,5 +73,5 @@ nav a:first-of-type {
     padding: 1rem 0;
     margin-top: 1rem;
   }
-}
+} */
 </style>
